@@ -1,0 +1,501 @@
+sample_id,question1,question2,label,Label_Text
+0,How do I get maximum upvotes in Quora?,Which question is getting the maximum upvotes in Quora and why?,0,no
+1,What are the top product design schools around the world?,What are the top product design schools in India?,0,no
+2,Who is the most powerful person in Washington who is neither an elected official nor serving in the administration?,"How easy is it to pass a ballot measure for Washington, DC?",0,no
+3,Why do we fall for people who don't feel the same way about us?,My AMCAT scores are English-50% Quantitative 66.8% logical 98.9% programming 85.9%? Can I expect interview calls?,0,no
+4,What are some inedible objects that you've always wanted to eat?,How competitive is the hiring process at Old Republic International?,0,no
+5,Can my grandma give me a blank personal check which can be used to pay for a purchase at Walmart?,"I attended an interview 6 months back. They gave me a verbal offer, but said as the company is going through a merger, they can't give me the offer at that time. I was asked to check in every month. They haven't said no yet. Should I still keep hoping?",0,no
+6,How effective is Instructor Led Online Training for Computer Programming courses?,Can anyone learn how to code?,0,no
+7,What is your experience after working for few years by getting selected through SSC CGL?,What is life like after clearing SSC CGL?,0,no
+8,What are some ways to open Interface Builder in XCode 5?,What are ashby charts?,0,no
+9,What was the first sub atomic particle?,How many sub atomic particles are there in an atom?,0,no
+10,Which are the Joker's best quotes?,What would be the best death for the Joker?,0,no
+11,What is it like to attend GDC?,What was it like to attend GDC in 2016?,0,no
+12,What are good masters programs in clinical psychology?,What are the most important courses for a degree in clinical psychology?,0,no
+13,What are the best debt collection agencies in India?,Can collection agency from Dubai collect debt in India?,0,no
+14,What is your definition of a good person?,What is your definition of a perfect person? Why?,0,no
+15,"If I qualify SIA youth scholarship, should I take it?",Should I take a job with a startup if I don't feel qualified enough?,0,no
+16,How can I study biology conceptually?,What are some tips for studying biology?,0,no
+17,How can you convert a iMovie file to a MP4?,How do I convert a flash file to MP4?,0,no
+18,"""Is there any IFTTT recipe to automatically change """"Do Not Disturb"""" setting in iPhone ?""",Can Google Android be sued for wrongful death because the mute and the do not disturb functions on Lollipop OS do not work and kept the user from getting sufficient sleep?,0,no
+19,Where are there haunted places in Bournemouth?,Why does he tell me that I am a good friend while being so cold to me?,0,no
+20,What is the best way to find quality resources?,When the Korean war started what kind of anti aircraft guns were the UN forces using?,0,no
+21,Can I get a job in USA during my visit to US on visitor Visa? Can I search for job there and get a job along with their work Visa?,Can I get a job in Dubai with a visitor visa?,0,no
+22,Ì am a .Net developer having 3 years of work experience working in Bangalore now I want to relocate to Hyderabad.suggests me how can I relocate?,I have experience working in School and running a business. Now I want to start my own pre-school. Can I get the guidelines of how to start?,0,no
+23,If texts I'm sending say not delivered does that mean the person has blocked my number?,"""Why does a text message say """"not delivered""""?""",0,no
+24,What are the best research topics for structural engineering student?,What are the best research topics in manufacturing engineering?,0,no
+25,What's a car engine life in kilometers?,What is the life of a Honda petrol car in Kilometers?,0,no
+26,What are some tips on making it through the job interview process at Opus Bank?,What are some tips on making it through the job interview process at Commerce Bank?,0,no
+27,When can we expect capitalism to collapse in the same way we witnessed communism collapse?,Will the United States ever collapse?,0,no
+28,What are the wings of bats made of?,"""What are """"bat wings""""?""",0,no
+29,Can India and Pakistan be friends?,Why should India and Pakistan be friends?,0,no
+30,Why is my Belkin N150 router blinking orange?,How do I setup a Belkin router on a Mac?,0,no
+31,What is a good website for Maryland chiropractic webinars and online CE?,What is a good website for Maine chiropractic webinars and online CE?,0,no
+32,How do you distinguish if a US phone number is mobile or landline without any input from the phone number owner?,How do you find the owner of a business from the phone number?,0,no
+33,What are the benefits of chanting nam myo ho renge kyo?,What are your experiences with chanting Nam Myoho Renge Kyo?,0,no
+34,What are the different types of bra available in India?,What is the difference between bra size 34 and 35 in india?,0,no
+35,"If the US Government suspended the Constitution and sent out the military to collect all firearms, would it be moral for the citizens to resist?",I always feel tired after I go to home after school. I don't have energy to do things that I love. what can I do?,0,no
+36,How many hours before the departure of a train is its chart prepared?,What happens if an AC train ticket is on the waiting list after the preparation of a chart?,0,no
+37,What are the differences and similarities between aerobic anaerobic respiration?,Is the Krebs cycle considered to be aerobic or anaerobic? Why?,0,no
+38,What can we surmise from the apparent lack of people reading software Eula?,Are police allowed to read text messages from another people? Why or why not?,0,no
+39,Can science explain this?,Is there anything science can't  explain?,0,no
+40,What are some ways of cheering yourself up?,How can one cheer others up?,0,no
+41,"""Can somebody explain when and how you use """"lo"""" in Spanish?""",How did The Carolinas get founded? How are they different from other states?,0,no
+42,"What are some important things that some groups of people know, that others don't?",What are some important things you know but others don't?,0,no
+43,What is the chance of Hillary Clinton conceding her nomination to Bernie Sanders?,What are the chances of Bernie Sanders winning the Democratic nomination over Hillary Clinton?,0,no
+44,What's the best birthday present for a guy?,What can be the best birthday present for my cat?,0,no
+45,What's it like to get accepted to Harvard but not go?,What is it like to get admitted to Harvard?,0,no
+46,What does organic consist of in relation to food?,What is organic food?,0,no
+47,What is the best shampoo/conditioner remedy for very dry and frizzy hair in India?,"I have a very dry and frizzy hair. I want to get a shiny, smooth and soft hair naturally. What are some ideas?",0,no
+48,How do you create an empty heart symbol in text?,What do heart symbols mean in text messages?,0,no
+49,What are the topics covered under core Java?,How long would it take me to learn Java?,0,no
+50,Can concussions change your personality?,"I'm jst 2 yrs experienced web developer(PHP,wordpress). I'm doing MBA(H.R) correspondence course (1 yr completed) parallely. Nxt year plan to change my career. My decision is Right?",0,no
+51,Is it best for the age of conception to be lower or higher?,Should the age limit for driving be lowered?,0,no
+52,"As an entrepreneur, how do you balance wealth vs passion when you start up a project?",Do you think that valuation is an exact science? Should we always end up with the same value when valuing a company such as a start-up?,0,no
+53,"If you have an offer from one company, and are interviewing with another company, can you ask the company to expedite the interview process?",Is it generally a good idea to mention any on-going interviews/offers that you may have to another company you are interviewing with?,0,no
+54,What should I look out for when looking to purchase a used Jeep Wrangler?,I am considering buy a Jeep Wrangler and I live in Chicago. What are the pros and cons of owning one living in a big city?,0,no
+55,What is the best course for learning data structures?,How can I learn data structures effectively?,0,no
+56,How do you define whether someone is a senior iOS developer?,How would you go about progressing from being a junior to a middle/senior iOS developer?,0,no
+57,Why would an alligator drag a human into the water?,"If alligators can be albino, can humans?",0,no
+58,Why can some people make many friends and some make very less or no any?,Why do people have many acquaintances but very few friends?,0,no
+59,Is a second hand Macbook Pro 2012 worth it?,Is buying a second-hand MacBook worthwhile?,0,no
+60,How can I get more likes on my Facebook picture?,How do I get more likes on Facebook page quickly?,0,no
+61,Where can I get demographic predictions about the United States?,What is the religious demographic of the United States military?,0,no
+62,"In how many ways can a person in India easily escape, even if he is involved in a murder or any other deadly crime?",How many murder cases are pending in India?,0,no
+63,What does it feel like to be eaten alive by a Microraptor?,What does it feel like to be eaten alive by a Hadrosaurid?,0,no
+64,Is BJP not corrupt?,Is BJP corrupt?,0,no
+65,When is iOS 10 coming out?,When does iOS 7 come out?,0,no
+66,What is the average cost of a Cirque du Soleil show?,How often do Cirque du Soleil performers make mistakes during a show?,0,no
+67,Is China more diverse than the USA?,Could USA ever become more populous than China or India?,0,no
+68,What was your study plan for bitsat?,What is the study plan for upsc?,0,no
+69,India: What things you shouldn't forget to take while travelling to USA from India for a long term stay?,Non-Resident Indians: What are some good things to take from USA to India?,0,no
+70,What if the human race is the first intelligent life to emerge in the universe? Could that be why we haven't made contact with alien life?,"If we human beings are so intelligent to create a life, why couldn't we escape death?",0,no
+71,"What are the main imports and exports of Venezuela, and how does Venezuela's industry compare to Montserrat's?","What are the main imports and exports of Venezuela, and how does Venezuela's industry compare to Mexico's?",0,no
+72,Can you miss someone you've never met?,Why do I miss someone who never existed?,0,no
+73,There is speculation Trump is trying to set himself up to start a right wing talk show after the election in the event he loses. What do you think?,What does it feel like to lose a friend just because one was too stubborn to pick up the phone and talk after an argument?,0,no
+74,How do I sweat easily for a person who is suffering with cholinergic urticaria or hives?,Which is the most effective treatment for urticaria/hives?,0,no
+75,What is the total fee for IIT delhi 2016-17?,How do I prepare for GDPI for IIT Delhi (2016-18)?,0,no
+76,What are A&M Aggies?,What is an Aggie school?,0,no
+77,Why do long distance relationships fail?,Do long-distance relationships work?,0,no
+78,How do can I sell fragrances?,"I have Rs.500000, where shall I invest it?",0,no
+79,Why do I feel a burning sensation after I pee?,How does it feel to pee after long hours of retaining it inside?,0,no
+80,"""Is there a phrase synonymous to """"don't worry""""?""","""What is another way to say """"They have run out of water""""?""",0,no
+81,Is there an aerodynamic reason why missiles are always placed underneath a wing?,What are some good places to wing walk in the U.K.?,0,no
+82,What is the best coaching center for GRE in chennai?,What is the best coaching center for GRE in bangalore?,0,no
+83,What should I do in order to make realise the importance of my existence in my friend's (girl) life?,Is it difficult to make a girl friend in VIT?,0,no
+84,Why is life seemingly more pointless the longer you live?,It seems as though everyone is on social media and their lives seem exciting. How can my life be interesting with out being on any social media?,0,no
+85,Is astrology spiritual?,Is there any scientific evidence that supports astrology?,0,no
+86,Is Educational Psychology a Science of Education?,What Is Educational Psychology?,0,no
+87,"I am an Indian married female with a B. Tech in ECE. I worked as a Java developer for 5 years, and am planning to do a MBA in Germany to switch to a non technical role. What are some various job roles, MBA streams and universities to look for?",I am working in a Business Development Role in a reputed IT company after MBA for the past 1 year. How to switch into a brand management role?,0,no
+88,Why are there so many Indians answering on Quora?,How many Indians are there on Quora?,0,no
+89,What does Apigee do?,What is it like to be a customer of Apigee?,0,no
+90,How do we cite Indian Supreme Court cases and government reports in bluebook style?,How do I cite a U.S. Supreme Court case?,0,no
+91,How does Germany feel after the muslims terrorist attack in France?,What impact will the Paris attacks have on Muslims living in France?,0,no
+92,What are the different fields of employment in ‪#‎BigData‬?,"I had an Uber ride today, but the driver was not the same as I saw on my phone? Should I hold Uber legally responsible and file a case against them?",0,no
+93,What are the best firms to use for one-off market analysis/competitor research reports?,How do I make a research report on Indian vacuum cleaner supply chain analysis? I have to do so for an interview and what excel skills should I use?,0,no
+94,Why do hot guys make my pussy wet?,"""Why do people make the assumption that calling someone a """"pussy"""" would imply a weakness?""",0,no
+95,How many virtual law firms are there in India?,Can a company secretary become a partner in a chartered accountant firm or a law firm in India?,0,no
+96,"In an animal cell, what are the functions of the smooth endoplasmic reticulum?",What is the definition and function of Smooth Endoplasmic Reticulum?,0,no
+97,"I want to build one marriage hall in my land, how do I get finance assist from bank? If so which bank is offers such loan?",Which are the major highways in California and how are they compared to the major highways in Hawaii?,0,no
+98,Male Sex Workers and Male Prostitutes: How does one become a gigolo in Delhi?,What is career prospect and life of a Male escort or Gigolo like in India? What are the problems they face in their real world.,0,no
+99,What individuals and events in history are a source of pride for Somalia?,What individuals and events in history are a source of pride for India?,0,no
+100,How can I overcome regret?,How do you overcome regret?,0,no
+101,Can you ever forget your first love?,How does one forget your first love?,0,no
+102,Where can I learn everything about trading and investing?,I am mphil in chemistry.can I get jobs in abroad.? How can I apply.?,0,no
+103,Should there be a dress code for college students?,Why is there a dress code in medical colleges?,0,no
+104,"""Is a """"D"""" passing in high school?""",How can I learn engineering without having to pass high school?,0,no
+105,How can someone hack my WhatsApp?,Can WhatsApp be hacked?,0,no
+106,How long does it take to hatch a chicken egg? How is the process carried out?,What might happen if i jump from the atmospher and then freefall into the ocean?,0,no
+107,How do you define success in life?,How is success defined in life?,0,no
+108,What happens when you don't eat after exercising?,Have you ever been kidnapped?,0,no
+109,What are the most interesting products and innovations that Spark Therapeutics is coming out with in 2016?,What are the most interesting products and innovations that United Therapeutics is coming out with in 2016?,0,no
+110,How do you ping a router?,How can I ping server?,0,no
+111,What does it take to become a TV show host?,How do one become a host for a TV travel show?,0,no
+112,What are some of the best jobs?,What are some interesting jobs?,0,no
+113,How do you do the Insanity workout?,Is the Insanity workout healthy?,0,no
+114,What is the symbolism of the number 8?,What is the symbolism of the number 1?,0,no
+115,What makes Damascus steel unique?,How were Damascus steel blades originally made?,0,no
+116,"What is Conyers, GA weather like in winter?","What is Conyers, GA weather like in the summer?",0,no
+117,"Which is better, LIC policy or PPF?",Which is the best LIC policy?,0,no
+118,What are some unconventional dating site ideas?,Do dating sites give sex dating or is it just waste of money?,0,no
+119,What are the most trustworthy and fairly-priced cell phone unlocking sites in North America?,How do you unlock a Samsung cell phone?,0,no
+120,How do I get a job as a Systems Engineer in Infosys?,How is it to work as a system engineer in Infosys?,0,no
+121,"What is the best email subject line you have received from Snapdeal, Flipkart or Amazon or any other deal site?","Which subjects of IT and computer science are required to improve if one wants a job in companies like Amazon, Flipkart or Snapdeal?",0,no
+122,What material are thoughts made of?,What is your deepest thought?,0,no
+123,Do dominant vendors in a space ever force customers to sign non-competes?,Do dominant customers in a space ever force vendors to sign non-competes?,0,no
+124,Do special forces use wing suits?,What is the process for starting online advertising company? Describe it step by step.,0,no
+125,Who is the world 's greatest fearless batsman and why?,What is the bravest thing ever done by a cricketer?,0,no
+126,What would happen if there is no transmission fluid in an outomatic car?,What will happen if I drive without transmission fluid?,0,no
+127,"What's the difference between a manager, a director and a chief officer?",What is the difference between a director and managing director?,0,no
+128,What should I expect in a Software Engineer interview at Google and how should I prepare?,"Who interviewed for a software engineering role at Google, Facebook, Amazon and got in without preparing for the interview?",0,no
+129,How long should I wait for someone I love before I decide to move on?,How long do you wait for someone you love before you decide to move on?,0,no
+130,What are the best/worst cases of using Triggers with MySql,What things to keep in mind while purchasing a used car?,0,no
+131,"I have registered for PhD (no NET) (phy) in 2013, now waiting for final defense. Am I eligible for Assistant prof Jobs after awarding?",Charging Late Fees and Penalties in India?,0,no
+132,Why is Balsam plant wilt during midday even if the soil is well watered?,Why is Mumbai ocean water soil color and looks dirty?,0,no
+133,Why do unrooted tests occur when doing a JUnit test for a single method of a test class?,How can I do an API test using JUnit?,0,no
+134,Is it harmful to cook or eat in aluminium utensils?,Can I eat extra virgin olive oil without cooking?,0,no
+135,"What are the differences between chromosomes, chromatids and chromatin?",Are genes that do not have a 9:3:3:1 ratio on the same chromosome or on different chromosomes?,0,no
+136,"If Canada visitor visa is rejected, do they put the rejection stamp on passport?","Its been a month my friend has applied for Canada Study Visa, the status is still showing processing. Is there a chances of Visa getting rejected?",0,no
+137,Which are the safest cities in India?,Which is the safest city in India for women? What are the things that they are doing right which New Delhi is doing wrong?,0,no
+138,Who was bhishma in his past birth?,How was Bhishma born?,0,no
+139,Can a judge force someone to stop taking their legally prescribed buprenorphine?,Can the people of India force the political parties to fulfill the promises they make during elections? Can their be a legal way to do so?,0,no
+140,How do you design a program that makes change?,Every book can be summarised to a few lines of the main plot. Do writers add layers and characters to a forethought plot or the other way around?,0,no
+141,What does it feel like to step on the moon?,What are some amazing facts about the Moon?,0,no
+142,What is the purpose of cleaning graveyards?,I dreamed of seeing a man in black on a graveyard. What does that mean?,0,no
+143,What is the minimum balance to be maintain in hsbc savings account?,What if I don't maintain minimum balance in my HDFC saving account?,0,no
+144,Why don't most of the female artistic gymnasts develop hips?,What causes female gymnasts' crotches to bulge out?,0,no
+145,What is CUDA? How is it linked to NVIDIA? What does CUDA have to do with GPU?,What is OpenGL? How is linked to GPU? What are the differences between CUDA and OpenGL? Is it restricted to any particular graphics card family?,0,no
+146,Is DC 5V 1A enough to power a hardisk while connecting it to a phone?,Can a non resident purchasea BB gun in PA?,0,no
+147,Can I use any other ink (except blue and black) to highlight points in english in boards?,Should one use simple English in a CBSE board English exam?,0,no
+148,How can I improve interview questions answer?,How do you answer an interview question which has no answer?,0,no
+149,How can I find the email to an Instagram account?,How do I find people on Instagram by email?,0,no
+150,What are some cute names to call your boyfriend in Spanish?,What are some cute names to call your boyfriend?,0,no
+151,Do you need to apply for US military school before permanent residence for foreigners?,"Is it true that if you reside within the United States for 4 years legally, you are eligible to apply for a permanent residency (green card)?",0,no
+152,What are the top job portals in India?,What are the top 5 jobs in India?,0,no
+153,How CAN I MARRY A GIRL YOUNGER than ME 10 YEARS?,How do I attract a girl/woman who is 10 years younger than me?,0,no
+154,Why should I learn Python instead of Java?,"Between Java and Python, which one is better to learn first and why?",0,no
+155,Need career related advice. I am confused as to what should I go for right now. Please help?,I am 25 years old and I'm now thinking about how I have never achieved anything in my career. I studied a B.Tech in mechanical engineering. I worked for many private companies. Now I realise that my career is not going on the right path. What do I need to do next for my career?,0,no
+156,What do you think of Youth4work.com?,What do you think of KickTheList.com?,0,no
+157,What is the name of place where krishna died?,Is Lord Krishna a myth?,0,no
+158,"How can I plan a 2 week European vacation for under $3,000?",Is traveling alone to Europe safe? How much does it cost for a 2 week European vacation?,0,no
+159,Is our body basic or acidic?,Is blood acidic or basic?,0,no
+160,How are you feeling right now?,Are you wearing socks right now?,0,no
+161,How do you ionize salt?,What does ionized salt look like?,0,no
+162,What are the guest privileges with an LA Fitness membership?,How do you get a membership at LA Fitness?,0,no
+163,Dating a married man?,Why am I dating a married man?,0,no
+164,Did India meet Abdul Kalam's 2020 vision so far?,How far do you think India has reached on President APJ Kalam's vision in the book India 2020?,0,no
+165,Should I study Android programming if I want to enter the mobile game industry or should I just learn Unity and forget about what the underlying code behind Android games do?,"If I want to use Unity 3D to make games, what coding/programming language would be important to learn? Would it even be necessary to learn any?",0,no
+166,What is your most amazing personal story of traveling to Philippines?,What is your most amazing personal story of traveling to Barcelona?,0,no
+167,How does a woman feel after sex?,What does sex feel like for women?,0,no
+168,What do Muslims think of Gandhi?,What do Indian Muslims think about MIM?,0,no
+169,Which university in Australia is best for public health courses?,What's the best university to do a Ph.D in public health from?,0,no
+170,How much weight will I lose if I don't eat for a week?,How much weight will I lose if all I drink is water for a week and/or a month?,0,no
+171,Is there a scientific proof for claiming that understanding abstraction or mathematics is the pinnacle of human intellect?,"""Psychology of Science: How plausible is the claim that there exists a separate dimension known as """"aesthetic discernment"""" - that drives just as much of the variation in ability to create profoundly creative scientific/mathematical work - as intelligence does?""",0,no
+172,"How do I design a draft tube using the outlet velocity from turbine and flow rate and head, rpm?","What is head in pumps? What is the physical meaning of head in pressure head, velocity head, kinetic head, etc.?",0,no
+173,What is the Google Penguin 3.0 update and its effect?,What is the Google Penguin update?,0,no
+174,Is it okay to wear a black shirt with khaki pants?,What pant should I wear for a white shirt?,0,no
+175,What is snapdragon processor?,"Which processor is better (faster/more efficient), Snapdragon or Intel Core?",0,no
+176,How did the Enlightenment influence the French Revolution?,What effects did the French Revolution have?,0,no
+177,What are the best ways to solve physics problems?,How do we solve this physics problem?,0,no
+178,How does King Digital Entertainment make money?,What is King Digital Entertainment? What do they do?,0,no
+179,Who are the most beautiful porn stars?,Who is this porn star?,0,no
+180,Why would you as US working professionals eat out at work?,Why would a person be more motivated as a student than he/she is as a working professional?,0,no
+181,What's the real success in life?,What is Jon Snows reputation outside of Westeros? Does he have one?,0,no
+182,How can I prepare for both the GATE and IES?,How do I start preparing for IES?,0,no
+183,Is it common for cyclists to wear pollution masks?,When should a cyclist wear a pollution mask?,0,no
+184,What is the future of e-commerce in India?,What is it like to work at a startup?,0,no
+185,"When you extract a blackhead, what is the stuff that comes out and why isn't it black?",What are some ways of preventing blackheads especially on the nose?,0,no
+186,What are best testing tools?,What is the best A/B testing tool?,0,no
+187,How much does it cost to build a bridge?,How much it would cost to build a bridge from San Francisco to Hawaii?,0,no
+188,What do solid black armband tattoos symbolize?,How do I draw a small tattoo which looks like a love symbol?,0,no
+189,Can Accutane stunt growth?,What is accutane and is it possible to stunt growth?,0,no
+190,What traffic laws in Australia are particularly hard for foreign drivers to get used to?,What traffic laws in Tanzania are particularly hard for foreign drivers to get used to?,0,no
+191,"When Is the Earth more protected from the Sun solar wind or EM radiation, summer or autumn?",Is the Earth magnetic field always face the Sun the same way as its circulate around?,0,no
+192,Why are most African Americans easily swayed by pop culture media?,Are African-American southern chefs underrepresented in main stream media as opposed to their white American counterparts? Why?,0,no
+193,"How can I get into top companies like Amazon, Google, Facebook, DropBox, SalesForce and Box?","Is my resume good enough to get an interview with a top-tier tech company like Google, Uber, Facebook, or Amazon for Software Engineer?",0,no
+194,"Is it nice to swim in the ocean? Generally speaking; I don't mean with trash or monsters, etc.",How does voltage and phase of an electric motor are related?,0,no
+195,What are the names of the noble houses and the Seven Kingdoms of Westeros?,Which kingdom is not one of the seven main kingdoms in Westeros?,0,no
+196,Could covering car dashboard with mats affect the function of a passenger's airbag?,Why does the airbag light stay on in my car?,0,no
+197,Which are the best Hindi (Bollywood) romantic songs for a couple dance?,Which are the best old Hindi (Bollywood) romantic songs for a couple dance?,0,no
+198,What type of clothes do you wear?,What type of clothes should I wear?,0,no
+199,What is the best SEO service provider in Bangladesh?,What is the best SEO Service provider?,0,no
+200,What is the etymology of the word 'brouhaha'?,What is the etymology of the word 'Singapore'?,0,no
+201,"Did anyone know from which source (i.e, either from which book or website) AMCAT questions are mostly asked?",From which site I can ask any question of physics?,0,no
+202,How long did it take you to decide not to buy a Tesla car?,How long did it take you to decide to buy a Tesla car?,0,no
+203,"What is a suitable solar panel installation provider near Peoria, Arizona AZ?","What is a suitable solar panel installation provider near Prescott, Arizona AZ?",0,no
+204,Without establish credit what's the 1st step to buying a house with a Bank & owning a house and renting it out at the same time ?,What stops someone from buying houses with a mortgage and having the tenant pay the mortgage in their rent? Why not do this with 50 houses?,0,no
+205,What advice do you have for me?,What advice do you have for others?,0,no
+206,Can I apply for a SBI ATM card online?,Cash withdrawal occurred from my SBI account which wasn't done by me. The ATM card is with me all the time. What should I do now?,0,no
+207,What is meant by turbine?,What is mean by catenary effect in turbine?,0,no
+208,What kind of music do you listen when you're designing architecture?,"""What kind/genre of music do you listen to when you're """"designing""""?""",0,no
+209,What can I do to improve my pronunciation (english)?,How can I improve my pronunciation in any language?,0,no
+210,How would you protect an idea for an online service that could be quite easily copied?,How do I protect an idea?,0,no
+211,How should I prepare for UPSC main exam qualifying paper hindi?,How do I prepare for compulsory Indian language paper in UPSC mains?,0,no
+212,Why don't all planets have rings?,Why the jovian planets have rings around them?,0,no
+213,How will the JOBS Act crowdfunding bill affect small businesses (if at all)?,How do I make a job application for my small business online?,0,no
+214,Who created Metacrawler.com?,Who created Quotev.com?,0,no
+215,Where can I find French news shows with English subtitles?,Can you upgrade iPad 2 from 16gb to 32gb?,0,no
+216,How can I open a bank account in Malaysia?,How can you open a bank account?,0,no
+217,Is it fine for a 19 year old girl to date an 18 year old guy?,Is it legal for a 15 year old boy to date a 18 year old girl?,0,no
+218,What are some tips for writing a National Honor Society application essay?,What is a good example of a 500 word essay?,0,no
+219,When is 'Sinister 2' movie going to release in India?,What are the most anticipated films for 2017?,0,no
+220,What is the easiest way to commit suicide?,"What is the cheapest, painless, easiest way to commit suicide?",0,no
+221,How can I use Ubuntu without installing it on my laptop?,How do I install Ubuntu 14.04 on my C drive. Without corrupting other drives?,0,no
+222,What should I do to start a web application project?,How do I set up a web application project?,0,no
+223,Which is the better city to live: Hyderabad or Pune?,Which is the greatest city to live: Chennai or Hyderabad?,0,no
+224,Can someone find you from your phone number on their contact list on snapchat?,Why does Snapchat verify your phone number?,0,no
+225,How sane it is to marry inter religion without the knowledge of parents?,Who is the smaller people in the world?,0,no
+226,Is there a free Tai Lopez 67 steps download link?,What makes Tai Lopez such a charismatic speaker?,0,no
+227,Is it normal to imagine having sex with other guy when having sex with my boyfriend?,Do married women imagine others when having sex with their husbands?,0,no
+228,Which programming language will be in demand?,Which programming language is in demand at canada?,0,no
+229,Why was SEAL Team 6 (DEVGRU) chosen over Delta Force (1st SFOD-D) for the Abbottabad operation?,When Bin Laden was taken out why was everyone referring to DEVGRU as SEAL Team Six?  Why revert to their original name?,0,no
+230,What is the purpose of slip rings in an alternator?,Electrical Engineering: What is difference between slip ring and brush?,0,no
+231,Why does a country need to win a medal at Olympics?,How does a country benefit from winning a lot of medals at the Olympics?,0,no
+232,What is the most efficient design for a wind turbine?,What type of generator is most efficient to be used in a wind turbine?,0,no
+233,What bones are safe for a dog to eat?,Is it healthy for dogs to eat bones?,0,no
+234,Is there any science-backed criticism on Jonathan Haidt's moral foundations theory?,Does one have a moral right to take knowledge that you have ingested and put it back out?,0,no
+235,What is fixed income?,What are fixed income funds?,0,no
+236,How do arrogant people react and feel when they are ignored?,How do I stop feeling sorry for ignorant and arrogant people?,0,no
+237,Has a student ever made you (teacher) cry? Why?,Has a student ever made you cry?,0,no
+238,"""When is the anime """"Naruto Shippuden"""" going to end?""",Does Shikamaru die in Naruto Shippuden?,0,no
+239,"How do I know how to be a man, and do the right thing?",How can I do the right thing?,0,no
+240,Is Ranchi an emerging big city in eastern India?,Why is there a lack of jobs in Biratnagar even when it is the 2nd largest city of Nepal and an industrial hub of Eastern Nepal?,0,no
+241,Should I learn Python?,How should I start learning Python?,0,no
+242,Is Sansa Stark in love with Littlefinger? Or is she up to something?,"On the show, has there been any hint that Sansa will kill Littlefinger?",0,no
+243,What are the most popular pizza toppings in Pizza Hut Panama? Why?,What are the most popular pizza toppings in Pizza Hut Spain? Why?,0,no
+244,Do people love Taylor Swift?,What is it like for a biology student (no maths background) to study in iiser?,0,no
+245,Why do some states not have a property tax?,What states have no property tax?,0,no
+246,How can I feel love?,What does falling in love feel like?,0,no
+247,How can you determine the chemical formula for barium phosphide?,What is the formula for barium phosphate? How is it determined?,0,no
+248,How can one embrace the shadows in personality that are at times strongly criticized and resisted?,"How can one offer genuine criticism without hurting the person's self esteem? Also, how does one take criticism in the proper spirit?",0,no
+249,Why are women attracted to men with good jobs?,How can I ask for a job to a person I don't even know?,0,no
+250,What kind of animals are distinct to North America?,What are common animals native to North America?,1,yes
+251,"When women vote for Hillary because of her gender, is that sexist?",Is it just as sexist to support Hillary Clinton because she is a woman as to not support her because she is?,1,yes
+252,Is working so hard worth it?,Is working hard worth it?,1,yes
+253,Have you ever had sex with a stranger?,Did you ever had sex with a stranger?,1,yes
+254,Why do so many people on Quora ask stupid questions they could find answers to if they spent less than 5 minutes on a search engines?,Why do people ask questions on Quora that could simply be googled?,1,yes
+255,How can I improve my English writing skills by myself?,What are the best ways to improve my writing skills in English.?,1,yes
+256,What are some problems people of Brazil think Brazil is facing today?,What are the biggest problems facing Brazil?,1,yes
+257,Where can I get list of stylish collection of designer floor tiles in Sydney?,Where can I get wonderful floor tiles company in Sydney?,1,yes
+258,What is a good site to learn hacking?,Where can I learn to hack?,1,yes
+259,What are the ways to end loneliness?,How could I get rid of loneliness?,1,yes
+260,What is it like to have a boyfriend in Indian army?,Why it is like to have a boyfriend in Indian Army?,1,yes
+261,How will abolishing rs.500 and rs.1000 notes reduce corruption and identifying black money?,Will banning 500 and 1000 notes can stop the black money?,1,yes
+262,Which book would you recommend to improve English?,What are some good books or resources to improve English?,1,yes
+263,How long can it take to learn Java pretty well?,How long does it take to learn Java?,1,yes
+264,What questions are usually asked during an interview for an iOS developer for a fresher?,What questions are usually asked during an interview for an iOS developer?,1,yes
+265,Who in the Earth named Earth?,Why is the earth called earth?,1,yes
+266,What are the best was to lose weight?,How do I lose 20-30 kg?,1,yes
+267,Which is the most wonderful creation of God on earth?,What is the most wonderful creation by our God?,1,yes
+268,Why do seasons exist?,How do seasons work?,1,yes
+269,Which is the best Smartphone under INR 15000 ?,Which phone is best to buy under 15000?,1,yes
+270,What is a way to get your eyes to change color or get lighter?,Will drinking lemon water or dropping honey in eyes make your eye color lighter?,1,yes
+271,"Will the world run out of fresh, drinkable water soon?",Will the world eventually run out of fresh water which can be drank?,1,yes
+272,Why do we love people?,Why do people love people?,1,yes
+273,Which course is better: MS in finance or MS in financial engineering?,Which course is better- MS in finance or MS in financial engineering?,1,yes
+274,Which is the best site to download movies?,What are some of the best websites to download movies?,1,yes
+275,How do I promote mobile application?,How do I start promoting my mobile application?,1,yes
+276,How does love make you happy?,Why does being in love make one happy?,1,yes
+277,What the difference between western culture and Chinese culture?,What are the major differences between Chinese and western culture?,1,yes
+278,What are the sexiest things someone has said to you?,What is the sexiest thing someone has said to you?,1,yes
+279,What are some good horror movies?,What are the best horror movies?,1,yes
+280,What is it like to be hunted by the FBI?,What does it feel like to be hunted by the FBI?,1,yes
+281,What are the pros and cons in the various sectors of the Indian economy by banning Indian Rupees of 500 and 1000 notes? What lead to this short notice by PM Narendra Modi?,What is the main reason for discontinuing 500 and 1000 Rupees Note in India? What are the pros and cons of it?,1,yes
+282,What are some healthy daily activities and habits every student should adopt?,What are your daily habits that improve your productivity and creativity?,1,yes
+283,How do I improve English writing skills as well as the ability to analyse texts as an English learner?,How should I improve my English speaking and writing skills?,1,yes
+284,How is career important in our life?,How is our career important in our life?,1,yes
+285,What are proper nouns? What are some examples?,What are examples of proper nouns?,1,yes
+286,How gold is formed?,How is gold formed?,1,yes
+287,Will Brexit affect UK's ESA membership?,Will Britain’s exit of the EU affect the UK's involvement in the ESA?,1,yes
+288,Is it interesting to work as a cyber security?,What is it like to work in cyber security?,1,yes
+289,What's epigenetic?,What's the evidence for epigenetic inheritance?,1,yes
+290,Which is the short answer in Quora with many upvotes?,What are some of the short answers on Quora with the most upvotes?,1,yes
+291,What is a circuit breaker?,What is circuit breaker?,1,yes
+292,"Who is better, Clinton or Trump?",Is Hillary Clinton really worse than Donald Trump?,1,yes
+293,"What is actual meaning of life? Indeen, it depend on perception of people or other thing?",What is the meaning of my life?,1,yes
+294,"Is EEE in VSSUT, Burla good? Is the placement good? What type of companies recruit EEE graduates?","How is the EEE branch at VSSUT, Burla? How good is the placement scene?",1,yes
+295,How can I start preparing for GATE 2016 within 4 months?,How do I prepare for gate in 6 months?,1,yes
+296,Is there any scientific evidence of life extending after death?,Is there any solid evidence to suggest that there is life after death?,1,yes
+297,Does long distance relationship work?,Do long distance relationships ever work out?,1,yes
+298,How do I get a thin waist?,How do you get a skinny waist?,1,yes
+299,Why were the Oslo Accords important?,What were the Oslo Accords? What was its importance?,1,yes
+300,How should one prepare for interviews?,How can I prepare for interview?,1,yes
+301,What opportunities exist after completing a B.Tech in mechanical engineering?,What is the best field for earning money after completing a B.Tech in mechanical engineering?,1,yes
+302,Share your review about Kabali movie?,What is your review of kabali movie and tell interesting scene?,1,yes
+303,"In a plant cell, what is the function of the vacuole?","Within a cell, what is the function of the vacuole?",1,yes
+304,What is dissociative identity disorder?,What is your review of Dissociative Identity Disorder?,1,yes
+305,How can I improve my English speaking ability?,What is the best way to improve my spoken English soon?,1,yes
+306,What is the best way to reduce weight?,How do i lose weight?,1,yes
+307,What is the most common reason people start smoking?,Why do I want to start smoking?,1,yes
+308,What are some good project topics for learning natural language processing?,What are some good topics for learning natural language processing?,1,yes
+309,Is there a way to restore deleted Instagram photos?,How do I find out if someone deleted an Instagram photo?,1,yes
+310,What was your life changing experience?,What is your most life-changing experience?,1,yes
+311,What do you think of the Government's move of banning old Rs. 500 & Rs. 1000 notes?,What are your views on banning 500 and 1000 rupee notes? How does it affect black money and is it really gonna work and expose all the black money?,1,yes
+312,What is your motivation in your daily life?,What motivates you in your daily life?,1,yes
+313,"If you ask someone to kill you, is it suicide?","If I ask someone to kill me, is it a suicide?",1,yes
+314,Can we attain supernatural powers by meditation?,Can we get supernatural power from meditation?,1,yes
+315,Why is Spotify nott available in India?,Daniel Ek: When will spotify be available in India?,1,yes
+316,How does your brain work?,How does the brain works?,1,yes
+317,Who is the most corrupt indian politician?,Who is the most corrupt Indian politician till date?,1,yes
+318,How much weight can I lose by not eating?,How much weight can I lose if I don't eat?,1,yes
+319,Which American restaurant chains can be found in Norway? What do Norwegian people think of them? B,Which American restaurant chains can be found in Norway? What do Norwegian people think of them,1,yes
+320,Why did DC Change Captain Marvel's name?,Why did DC have to change Captain Marvel's name but Marvel didn't have to change Scarecrow's name?,1,yes
+321,How can you tell if someone is a psychopath?,How would you tell if someone is a psychopath or a sociopath?,1,yes
+322,How much does a MRI or CT scan of a head cost?,How much does a CT scan for the head cost?,1,yes
+323,How can porn ruins one's sex life?,Does porn ruin sex lives?,1,yes
+324,How can I speak English fluently and fast?,What are the best ways to speak English fluently?,1,yes
+325,What is the best way to improve reading speed?,What are some tips to improve my speed reading comprehension?,1,yes
+326,Where do humans originate?,From where did humans come?,1,yes
+327,What are some of the best Linux tutorials online?,What are some best sites to learn Ubuntu Linux for free?,1,yes
+328,What is the best way to get your girl back?,How can I get a girl back into me?,1,yes
+329,Is it good or bad to shave pubic hair?,Is it bad to shave pubic hair?,1,yes
+330,What are the differences between hibernate and toplink?,What are differences between toplink and hibernate?,1,yes
+331,Which is the best service LG refrigerator service center in Hyderabad?,Which is the best LG refrigerator service center in Hyderabad?,1,yes
+332,What is the best way to discipline a 3 year old kid?,What is the best way to discipline a child?,1,yes
+333,"If I do not monetize YouTube videos & upload copyright content, then are there chances that Google may block my account?",How do I upload YouTube videos which have copyright issues if I want to monetize them?,1,yes
+334,When did humans start naming themselves? What's the history behind names? Do non-human species use names?,When in history did we start giving people names?,1,yes
+335,Why do dogs generally bark and chase moving vehicles?,Why do dogs run behind a moving vehicle?,1,yes
+336,If a war between India and China happens will India be able to win?,Who will win if India and China will go to war?,1,yes
+337,"What is difference between CAT and GMAT in terms of syllabus, admission, difficulty and acceptance?",What is the difference between the CAT and the GMAT aspirants?,1,yes
+338,What is/are your New Year resolutions for 2017?,What is your resolution for this year 2017?,1,yes
+339,How will Trump becoming President affect India?,What will be the effects of Donald Trump being the US president on India?,1,yes
+340,How will demonetization affect India?,How will demonetization affect India & Indian economy?,1,yes
+341,How I can improve my English communication?,How can I improve my English Language?,1,yes
+342,Why do we get our brightest ideas in the shower?,Why do ideas come to me so easily when I am taking a shower?,1,yes
+343,How does currency work?,How do currency's work?,1,yes
+344,What are the best earphones under 1000Rs?,Which is the best earphone under 1000rs? Is soundmagic ES20 on top of that list?,1,yes
+345,What has been your best sexual experience?,What was the best sexual experience you've ever had?,1,yes
+346,"Could an argument be made that privacy regulations in the European Union, Germany and Austria are too tight?","Could privacy regulations be made so tight that even Germany and European Union wouldn't like it, at least in theory?",1,yes
+347,"Do you agree with the present education system of india? If not how do you want to change it? If yes, then share your views",How many of you want to change this education system in India?,1,yes
+348,What are your thoughts on the first presidential debate between Hillary and Trump?,What are your thoughts after the American presidential debate between Trump and Clinton?,1,yes
+349,This is scam website?,How do I check if any website is a scam or legit?,1,yes
+350,How many meters should one swim daily? Is swimming helpful to reduce belly fat?,Does swimming help to reduce belly fat?,1,yes
+351,How can I get meth out of my system in two days?,How can I dilute meth out of my system?,1,yes
+352,How do I write a killer proposal on Upwork as a newbie?,How do I write proposal for job on upwork?,1,yes
+353,How Do I learn android app development?,How should I start learning Android app Development?,1,yes
+354,Physics: Is area a scalar or vector quantity?,Is area a vector or not?,1,yes
+355,How does temperature affect the locations of deciduous forest?,How does global warming affect the deciduous forest's locations?,1,yes
+356,What is the best way to fry chicken?,How do you make the best fried chicken?,1,yes
+357,How do I change gender in booked IRCTC e-tickets?,"I booked e-ticket from IRCTC but , My gender is wrongly registered , how can I change it?",1,yes
+358,How do I get cheap flight tickets?,How can I find cheap flight ticket?,1,yes
+359,Why does China support Pakistan inspite of all the proofs against Pakistan?,Why does China supports Pakistan?,1,yes
+360,How do I calculate tension in physics?,How to calculate tension in physics?,1,yes
+361,What are acids and bases? What are examples of this?,What are some examples of acids and bases?,1,yes
+362,How can one be more outgoing?,How do I be more outgoing?,1,yes
+363,Is there any real proof of ghosts?,Is there any proof that ghosts are real?,1,yes
+364,How can I be a better person and improve my questions on Quora?,"""How often do you mark questions as """"needing improvement"""" on Quora?""",1,yes
+365,From where I can LEARN Ethical Hacking?,Where can you learn ethical hacking?,1,yes
+366,What exactly is digital art?,What are the digital arts?,1,yes
+367,How did you get involved in your first extramarital experience?,How was your first extramarital experience?,1,yes
+368,How can I get rid of my foot fetish?,How do I get rid of a feet fetish?,1,yes
+369,What are the most effective ways to improve digestion?,How can I improve digestion?,1,yes
+370,Which country in the world has the best education system and why?,Which country have an amazing education system?,1,yes
+371,Is it good to have sex before a marriage?,Is it right to have sex before marriage?,1,yes
+372,What are existential questions?,What are examples of existential questions?,1,yes
+373,How do I make friends in college? I went to clubs but no one talked to me.,How do I make new friends in university?,1,yes
+374,How do I improve my pronunciation of English?,How will I improve my spoken English?,1,yes
+375,What are possible affects to the body of someone with bipolar?,What happeneds to the body of a person with bipolar?,1,yes
+376,What are chances of another war between India and Pakistan?,How does our economy effect if war happens between India and Pakistan?,1,yes
+377,Which is the easiest language to learn besides learning English?,Which is the easiest language to learn besides English?,1,yes
+378,How did the Jedi find force-sensitive children and was recruitment mandatory?,Were Force-sensitive children forced to join the Jedi Order?,1,yes
+379,Which is the best QuickBooks data recovery support number in New York?,What is Quickbooks tech support number in Arizona?,1,yes
+380,How do I learn stock market investing?,How do I learn the stock market?,1,yes
+381,What are some attention grabbers for a speech on global warming?,How do I write a short speech about global warming?,1,yes
+382,What are the advantages and disadvantages of GST bill?,What are the advantages & Disadvantages of GST bill?,1,yes
+383,What are some of the world's dangerous jobs?,What are the world's most dangerous jobs?,1,yes
+384,How does gravity affect light if it has no mass?,How does gravity affect light?,1,yes
+385,Which is the best Bollywood flim in this year 2016?,What is your favorite Bollywood movie in 2016?,1,yes
+386,Can we expect time travel to become a reality?,Is time travel possible? If yes how,1,yes
+387,Is it justifiable to leave your parents for love?,Is it right to leave your parents for love?,1,yes
+388,What are the work IT companies do?,What work is done in it companies?,1,yes
+389,I have an untreatable and life-long disabling neurological disease. What is the easiest and most painless way I can commit suicide?,What is the easiest and painless way to commit suicide?,1,yes
+390,Should I start my company as an LLC or sole proprietorship? Why?,Should I form an LLC or sole proprietorship for my business?,1,yes
+391,Can someone still see that I viewed their story if I disabled Instagram?,Can someone see that I've viewed their Instagram story once I've disabled temporarily my account?,1,yes
+392,How I should fix my computer while it is showing no boot device found?,"""How do I fix the """"Boot device not found"""" problem?""",1,yes
+393,What parts make up a microscope? What is the function of each part?,What are the different parts of a microscope? What are their functions?,1,yes
+394,"What is the relationship between government spending deficits, and the national debt?",What is the relationship between the national deficit and the debt?,1,yes
+395,What should we do after MBA?,What courses I should do after MBA ?,1,yes
+396,What are the safety precautions on handling shotguns proposed by the NRA in Vermont?,What are the safety precautions on handling shotguns proposed by the NRA in Maine?,1,yes
+397,How can I gain weight on my body?,How do I gain weight in naturally way?,1,yes
+398,Which are the best digital marketing agencies?,What are the best digital marketing agencies?,1,yes
+399,How is the decision made by Indian Govt to demonetize ₹500 and ₹1000 is useful?,What do you think is the reason for PM Modi’s instant decision to ban ₹500 and ₹1000 notes?,1,yes
+400,How do I get my tweet answered by ICICI bank?,How do I get my tweets answered by ICICI bank?,1,yes
+401,What went wrong with the polling in the 2016 US presidential election?,Why were the polling results and predictions for the US 2016 presidential election so inaccurate/wrong?,1,yes
+402,What are some ways to overlay images in Photoshop?,How are images overlayed in Photoshop?,1,yes
+403,Why do some people use Quora when a dictionary or Google could be used instead?,Why do people bother to ask questions on Quora they could just google to get the answer?,1,yes
+404,How did prediction algorithms used for the US presidential election go wrong?,How did the 2016 US election polls get it so wrong?,1,yes
+405,What are the best ten universities in the UK for a PhD in artificial intelligence or machine learning?,Colleges and Universities: What are the best ten universities in the UK for a PhD in artificial intelligence or machine learning?,1,yes
+406,What is the impact of temperature on battery capacity especially Li batteries?,How does the temperature affect the capacity of batteries?,1,yes
+407,How does Telegram make money?,How does the Telegram app make money?,1,yes
+408,What would've happened if the South won the Civil War?,What would have happened if the American civil was lost?,1,yes
+409,Why do empty vessels make the most noise?,Why do empty vessels make more noise?,1,yes
+410,Is it possible to recover an email deleted from the Gmail trash folder?,How can I retrieve and recover deleted items from my Gmail after mistakenly deleting and clearing trash?,1,yes
+411,What is the syllabus for electronics and communication in SBI and IBPS SO Assistant Manager (system) exam?,What is the syllabus for electronics and communication in SBI and IBPS SO Assistant manager (system)?,1,yes
+412,What are some of your embarrassing moments?,What are the most embarrassing moments in life?,1,yes
+413,"Why in constant pressure process, the change in internal energy becomes '∆U = m × Cv (∆T)'?","Why in constant pressure process, the change in internal energy '∆U = m × Cv (∆T)'?",1,yes
+414,What is Islamic banking and why does the RBI want it in India?,What is the meaning of Islamic banking or Islamic window? Why RBI is considering this type of banking system for conventional banks?,1,yes
+415,Who will win in the UP election?,Who will 2017 up elections?,1,yes
+416,How do I tie dye a shirt?,What are the best ways to tie dye a dress?,1,yes
+417,For you what is the meaning of life?,What's the meaning of life? (mathematically and logically),1,yes
+418,What are some of the evidences which proove that aliens do exist?,"Do aliens really exist? If so, what are the evidence(s) supporting such claim?",1,yes
+419,Is Fat Diminisher works?,Does the fat diminisher program work?,1,yes
+420,Which is the richest state of India?,Which is the richest state in India?,1,yes
+421,What is the smallest four digit number which when divided by 6 leaves reminder 5 and when divided by 5 leaves reminder 3?,"What is the smallest four-digit number which when divided by 6, leaves a remainder of 5 and when divided by 5 leaves a remainder of 3?",1,yes
+422,What would you do if you were invisible for a day?,What will you do if you become invisible for a day?,1,yes
+423,Does misogyny really exist?,Is misogyny real or fake?,1,yes
+424,What happen when we die?,What happens if we die?,1,yes
+425,What is cloaking in SEO?,What is the use of cloaking in SEO?,1,yes
+426,How can I realise if I am INFJ or INFP?,How do I know if I'm an INFJ or INFP?,1,yes
+427,How do you know if someone is lying to you?,How do I know that a person is lying to me?,1,yes
+428,What are the things you need to do in life?,What are some things you have to do in life?,1,yes
+429,What are some examples of easy argumentative essay topics?,What are some easy examples of argument essay topics?,1,yes
+430,What is it like being rich?,What's it like to be rich as in 1% rich?,1,yes
+431,Where do I go when I sleep?,Where do we go when we sleep?,1,yes
+432,What's the most important lesson you've learned in life?,What's the most important life lesson?,1,yes
+433,I'm 16 and I want to be a millionaire right now. Where do I start? What can a 16 year old do to make money in real estate?,I'm 15 right now. What can I do to become a millionaire by my 20s?,1,yes
+434,Which person came the closest to ruling the world?,"In all of human history, who came the closest to world domination?",1,yes
+435,How do you start a private equity firm?,How do I start a successful private equity firm?,1,yes
+436,What are some examples of 3 stanzas in poems?,What are some examples of three stanza poems?,1,yes
+437,How come I can't post pictures?,Why can't I post a picture on Quora?,1,yes
+438,How does one choose the best global health insurance plans for frequent travelers or expatriates?,What is the best short-term health insurance to get if you are planning to travel internationally?,1,yes
+439,I have an untreatable and life-long disabling neurological disease. What is the easiest and most painless way I can commit suicide?,What is the easiest way of committing suicide?,1,yes
+440,What is the best way to learn Synthetic Biology?,How do I develop my interest in synthetic biology?,1,yes
+441,Where and how to promote YouTube Channel?,What is the best way to promote your YouTube Channel?,1,yes
+442,Will you recommend professor Israr Sheikh online classes for CA final AS and INDAS?,How is Prof. Israr Sheikh's book for CA final accounting standards?,1,yes
+443,How do they know where to put deer crossing signs? Are they accurate?,How do a deer know where to cross the road?,1,yes
+444,How can I expect to contribute to an open source project on Github if my skills are low?,As a web developer how can I contribute to open source on GitHub?,1,yes
+445,Why does the sun rise in the east and set in the west but not the north and south?,Why does the Sun rise in the East and set in the West?,1,yes
+446,How can I be a private detective in India?,How can I become a detective in India?,1,yes
+447,What is the best custom Android ROM for a Samsung S5? Why?,What is the best custom ROM for Samsung Galaxy S5? Why?,1,yes
+448,Hi everyone. I'm a UPSC aspirant. Want to know best history optional coaching in Delhi-Chandigarh region. Thanks :),Which is the best coaching institute for history optional in delhi?,1,yes
+449,Anybody wants know to know how you can make an extra $1000 a month?,How do I make $1000 as extra income/month apart from the regular job?,1,yes
+450,What are the main goals of life?,What is the main goal of life?,1,yes
+451,"If we had a good first date and he tried to kiss me and texted me right after to say he had fun, why is he not contacting me at all for 3 days now?","After our 1st date that lasted only 90 mins for dinner, he tried to kiss me and texted saying he had a lot of fun. Is he interested or being nice?",1,yes
+452,Is Jon Snow still in love with Ygritte?,Was Jon Snow in love with Ygritte? What were his feelings towards her?,1,yes
+453,What are the most beautiful beaches in the world?,What is the most beautiful beach?,1,yes
+454,How do I get a loan with no credit?,Where can I get a loan with no credit?,1,yes
+455,How do i lose weight?,I'm overweight. How can I begin to lose weight?,1,yes
+456,"I want to learn Machine Learning, from where I should start so that I can learn ML (and mathematics) in 3 months?",How do I learn machine learning and from where?,1,yes
+457,What is pulse code modulation? What are some applications of it?,What is the pulse code modulation?,1,yes
+458,Why is gay marriage acceptable?,Gay marriage is acceptable?,1,yes
+459,Why do specific heat capacity of objects differ?,"What are the factors on which the specific heat of a material, like water, depends?",1,yes
+460,Why do some people believe that the world is flat?,I know some people that STILL believe the earth is flat. Why?,1,yes
+461,Why do you think 50% of people voted for slightly racist Donald Trump against Ted and Rubio in the Primary?,Why do you think 50% of people voted for racist Donald Trump?,1,yes
+462,What are some cool psychological hacks?,What are some Psychology hacks?,1,yes
+463,How do I manage my time to get much done in less time?,How do I manage time and routine?,1,yes
+464,How can I get into medical school?,How do I get into a top medical school?,1,yes
+465,Is Captain America the worst and the weakest superhero in Avengers Series? Why is he so hyped even though he doesn't have much powers?,What can Captain America do without his shield? Why is he even considered a superhero?,1,yes
+466,How likely is a war between the U.S and Russia?,Will the USA go to war with Russia?,1,yes
+467,What is the most revolutionary money making idea?,What is the most ingenious money making idea?,1,yes
+468,What does Bill O'Reilly think of Donald Trump?,What does Bill O'Reilly think of Donald Trump as far as anyone knows?,1,yes
+469,What is the best way to make your girlfriend happy when she is upset?,How do I make my girlfriend happy when she is upset?,1,yes
+470,What are the best available smartphones gadgets?,What are some of the best mobile gadgets?,1,yes
+471,Why don't India ban Chinese products to boost it's economy?,"Why India can't ban cheap, substandard, harmful Chinese goods?",1,yes
+472,How likely is it that Apple makes its own search engine?,Will Apple create its own search engine in the future?,1,yes
+473,What are the best weekend getaways around Pune?,What is the best weekend escapade from Pune?,1,yes
+474,Is Edward Snowden a hero or traitor?,"Would you characterize Edward Snowden as a hero, a patriot, both, or neither? Why?",1,yes
+475,Can I check who viewed my Instagram pic?,How do I know who viewed my instagram profile?,1,yes
+476,Why is the Tribunal in Hague a fake UN-backed tribunal in the world?,Who created the fake UN tribunal in Hague in the world?,1,yes
+477,How does the finance credit score work?,How does the credit score range work?,1,yes
+478,How do I run away from home?,How I run away from home?,1,yes
+479,How has being on Quora changed you?,How does Quora change you?,1,yes
+480,Does probability actually exist?,Is everything certain or does probability exist?,1,yes
+481,How do I stay longer in bed?,How I may stay long in bed?,1,yes
+482,What is difference between normal swing and reverse swing?,What is the difference between swing and reverse swing?,1,yes
+483,"""How come traffic from Quora comes up as """"direct / none"""" in my Google Analytics reports?""",Why does Google Analytics attribute traffic coming from a Quora post as direct?,1,yes
+484,"""What is the meaning of the phrase """"out with the old, in with the new""""?""","""What does the phrase """"out with old, in with the new"""" mean?""",1,yes
+485,How do I hack with cmd?,What is the best way to hack using cmd?,1,yes
+486,What is the best thing a friend has done to you?,What is the best thing your friend has done for you?,1,yes
+487,How do you get out of boredom?,How can I escape boredom?,1,yes
+488,What was the main cause that ended World War One?,What were the causes of World War I?,1,yes
+489,What is an alternative way to log in to Facebook?,What is an alternative way to log into Facebook?,1,yes
+490,Is it possible to get pregnant while you are on your period?,Is it possible to get pregnant during my period?,1,yes
+491,What would life be like on earth if we had two moons?,What would have happened if Earth had ended up with two moons? Would it have had any impact on the formation of life on Earth as we know it?,1,yes
+492,What is your favorite animal? Why?,What are your three favorite animals?,1,yes
+493,What are the best way to invest money?,Which one is the best way to invest money?,1,yes
+494,What are the pros and cons of spiritual awakening?,What are the pros and cons of spiritual enlightenment?,1,yes
+495,How do you create an innovative culture in a large corporation?,How do you foster a culture of innovation in a large company?,1,yes
+496,What are the safety precautions on handling shotguns proposed by the NRA in Maine?,What are the safety precautions on handling shotguns proposed by the NRA in New Jersey?,1,yes
+497,Where is the list of all the topics on Quora?,Where can I find a list of all Quora-related topics?,1,yes
+498,What are some good reads on Buddhism?,What are the best books on Buddhism?,1,yes
+499,How QuickBooks Proavisor Tech support Phone Number is Prominent for getting Solutions?,What is the quickbooks customer support phone number USA?,1,yes

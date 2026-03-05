@@ -1,0 +1,8 @@
+task,difficulty_score,rank,category
+MNLI,1.0,1,hard
+COLA,0.5991,2,medium
+PIQA,0.5534,3,medium
+QQP,0.5266,4,medium
+BoolQ,0.2589,5,easy
+SST2,0.1338,6,easy
+AGNews,0.1252,7,easy

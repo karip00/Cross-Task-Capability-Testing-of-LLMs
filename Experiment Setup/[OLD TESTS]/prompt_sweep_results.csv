@@ -1,0 +1,361 @@
+model,task,prompt_variant,label_variant,labels,accuracy
+Llama-3.2-1B,SST2,v1,default,"['positive', 'negative']",0.88
+Llama-3.2-1B,SST2,v2,default,"['positive', 'negative']",0.3
+Llama-3.2-1B,SST2,v3,default,"['positive', 'negative']",0.12
+Llama-3.2-1B,SST2,v4,default,"['positive', 'negative']",0.43
+Llama-3.2-1B,SST2,v5,default,"['positive', 'negative']",0.02
+Llama-3.2-1B,SST2,v6,default,"['positive', 'negative']",0.02
+Llama-3.2-1B,COLA,v1,default,"['acceptable', 'unacceptable']",0.0
+Llama-3.2-1B,COLA,v2,default,"['acceptable', 'unacceptable']",0.0
+Llama-3.2-1B,COLA,v3,default,"['acceptable', 'unacceptable']",0.0
+Llama-3.2-1B,COLA,v4,default,"['acceptable', 'unacceptable']",0.17
+Llama-3.2-1B,COLA,v5,default,"['acceptable', 'unacceptable']",0.0
+Llama-3.2-1B,COLA,v6,default,"['acceptable', 'unacceptable']",0.0
+Llama-3.2-1B,COLA,v1,acceptable,"['acceptable', 'unacceptable']",0.0
+Llama-3.2-1B,COLA,v2,acceptable,"['acceptable', 'unacceptable']",0.0
+Llama-3.2-1B,COLA,v3,acceptable,"['acceptable', 'unacceptable']",0.0
+Llama-3.2-1B,COLA,v4,acceptable,"['acceptable', 'unacceptable']",0.17
+Llama-3.2-1B,COLA,v5,acceptable,"['acceptable', 'unacceptable']",0.0
+Llama-3.2-1B,COLA,v6,acceptable,"['acceptable', 'unacceptable']",0.0
+Llama-3.2-1B,COLA,v1,correct,"['correct', 'incorrect']",0.0
+Llama-3.2-1B,COLA,v2,correct,"['correct', 'incorrect']",0.0
+Llama-3.2-1B,COLA,v3,correct,"['correct', 'incorrect']",0.0
+Llama-3.2-1B,COLA,v4,correct,"['correct', 'incorrect']",0.34
+Llama-3.2-1B,COLA,v5,correct,"['correct', 'incorrect']",0.0
+Llama-3.2-1B,COLA,v6,correct,"['correct', 'incorrect']",0.0
+Llama-3.2-1B,COLA,v1,valid,"['valid', 'invalid']",0.01
+Llama-3.2-1B,COLA,v2,valid,"['valid', 'invalid']",0.02
+Llama-3.2-1B,COLA,v3,valid,"['valid', 'invalid']",0.92
+Llama-3.2-1B,COLA,v4,valid,"['valid', 'invalid']",0.21
+Llama-3.2-1B,COLA,v5,valid,"['valid', 'invalid']",0.0
+Llama-3.2-1B,COLA,v6,valid,"['valid', 'invalid']",0.01
+Llama-3.2-1B,QQP,v1,default,"['duplicate', 'different']",1.0
+Llama-3.2-1B,QQP,v2,default,"['duplicate', 'different']",0.0
+Llama-3.2-1B,QQP,v3,default,"['duplicate', 'different']",1.0
+Llama-3.2-1B,QQP,v4,default,"['duplicate', 'different']",1.0
+Llama-3.2-1B,QQP,v5,default,"['duplicate', 'different']",0.59
+Llama-3.2-1B,QQP,v6,default,"['duplicate', 'different']",0.8
+Llama-3.2-1B,MNLI,v1,default,"['follows', 'neutral', 'contradiction']",0.0
+Llama-3.2-1B,MNLI,v2,default,"['follows', 'neutral', 'contradiction']",0.0
+Llama-3.2-1B,MNLI,v3,default,"['follows', 'neutral', 'contradiction']",0.0
+Llama-3.2-1B,MNLI,v4,default,"['follows', 'neutral', 'contradiction']",0.0
+Llama-3.2-1B,MNLI,v5,default,"['follows', 'neutral', 'contradiction']",0.0
+Llama-3.2-1B,MNLI,v6,default,"['follows', 'neutral', 'contradiction']",0.0
+Llama-3.2-1B,MNLI,v1,follows,"['follows', 'neutral', 'contradiction']",0.51
+Llama-3.2-1B,MNLI,v2,follows,"['follows', 'neutral', 'contradiction']",0.01
+Llama-3.2-1B,MNLI,v3,follows,"['follows', 'neutral', 'contradiction']",0.06
+Llama-3.2-1B,MNLI,v4,follows,"['follows', 'neutral', 'contradiction']",0.18
+Llama-3.2-1B,MNLI,v5,follows,"['follows', 'neutral', 'contradiction']",0.8
+Llama-3.2-1B,MNLI,v6,follows,"['follows', 'neutral', 'contradiction']",0.0
+Llama-3.2-1B,MNLI,v1,yes_no_maybe,"['yes', 'maybe', 'no']",0.03
+Llama-3.2-1B,MNLI,v2,yes_no_maybe,"['yes', 'maybe', 'no']",0.01
+Llama-3.2-1B,MNLI,v3,yes_no_maybe,"['yes', 'maybe', 'no']",0.0
+Llama-3.2-1B,MNLI,v4,yes_no_maybe,"['yes', 'maybe', 'no']",0.08
+Llama-3.2-1B,MNLI,v5,yes_no_maybe,"['yes', 'maybe', 'no']",0.05
+Llama-3.2-1B,MNLI,v6,yes_no_maybe,"['yes', 'maybe', 'no']",0.7
+Llama-3.2-1B,MNLI,v1,true_false,"['true', 'neutral', 'false']",0.76
+Llama-3.2-1B,MNLI,v2,true_false,"['true', 'neutral', 'false']",0.84
+Llama-3.2-1B,MNLI,v3,true_false,"['true', 'neutral', 'false']",0.91
+Llama-3.2-1B,MNLI,v4,true_false,"['true', 'neutral', 'false']",0.65
+Llama-3.2-1B,MNLI,v5,true_false,"['true', 'neutral', 'false']",0.11
+Llama-3.2-1B,MNLI,v6,true_false,"['true', 'neutral', 'false']",0.03
+Llama-3.2-1B,AGNews,v1,default,"['world', 'sports', 'business', 'technology']",0.71
+Llama-3.2-1B,AGNews,v2,default,"['world', 'sports', 'business', 'technology']",0.79
+Llama-3.2-1B,AGNews,v3,default,"['world', 'sports', 'business', 'technology']",0.79
+Llama-3.2-1B,AGNews,v4,default,"['world', 'sports', 'business', 'technology']",0.81
+Llama-3.2-1B,AGNews,v5,default,"['world', 'sports', 'business', 'technology']",0.51
+Llama-3.2-1B,AGNews,v6,default,"['world', 'sports', 'business', 'technology']",0.69
+Llama-3.2-1B,BoolQ,v1,default,"['true', 'false']",0.01
+Llama-3.2-1B,BoolQ,v2,default,"['true', 'false']",0.01
+Llama-3.2-1B,BoolQ,v3,default,"['true', 'false']",0.02
+Llama-3.2-1B,BoolQ,v4,default,"['true', 'false']",0.12
+Llama-3.2-1B,BoolQ,v5,default,"['true', 'false']",0.03
+Llama-3.2-1B,BoolQ,v6,default,"['true', 'false']",0.0
+Llama-3.2-1B,BoolQ,v1,true_false,"['true', 'false']",0.0
+Llama-3.2-1B,BoolQ,v2,true_false,"['true', 'false']",0.0
+Llama-3.2-1B,BoolQ,v3,true_false,"['true', 'false']",0.0
+Llama-3.2-1B,BoolQ,v4,true_false,"['true', 'false']",0.0
+Llama-3.2-1B,BoolQ,v5,true_false,"['true', 'false']",0.0
+Llama-3.2-1B,BoolQ,v6,true_false,"['true', 'false']",0.0
+Llama-3.2-1B,BoolQ,v1,yes_no,"['yes', 'no']",0.0
+Llama-3.2-1B,BoolQ,v2,yes_no,"['yes', 'no']",0.0
+Llama-3.2-1B,BoolQ,v3,yes_no,"['yes', 'no']",0.0
+Llama-3.2-1B,BoolQ,v4,yes_no,"['yes', 'no']",0.0
+Llama-3.2-1B,BoolQ,v5,yes_no,"['yes', 'no']",0.0
+Llama-3.2-1B,BoolQ,v6,yes_no,"['yes', 'no']",0.0
+Llama-3.2-1B,PIQA,v1,default,"['first', 'second']",1.0
+Llama-3.2-1B,PIQA,v2,default,"['first', 'second']",1.0
+Llama-3.2-1B,PIQA,v3,default,"['first', 'second']",1.0
+Llama-3.2-1B,PIQA,v4,default,"['first', 'second']",1.0
+Llama-3.2-1B,PIQA,v5,default,"['first', 'second']",1.0
+Llama-3.2-1B,PIQA,v6,default,"['first', 'second']",0.87
+Qwen3-1.7B-Base,SST2,v1,default,"['positive', 'negative']",0.99
+Qwen3-1.7B-Base,SST2,v2,default,"['positive', 'negative']",0.99
+Qwen3-1.7B-Base,SST2,v3,default,"['positive', 'negative']",0.96
+Qwen3-1.7B-Base,SST2,v4,default,"['positive', 'negative']",0.96
+Qwen3-1.7B-Base,SST2,v5,default,"['positive', 'negative']",0.98
+Qwen3-1.7B-Base,SST2,v6,default,"['positive', 'negative']",1.0
+Qwen3-1.7B-Base,COLA,v1,default,"['acceptable', 'unacceptable']",0.89
+Qwen3-1.7B-Base,COLA,v2,default,"['acceptable', 'unacceptable']",0.0
+Qwen3-1.7B-Base,COLA,v3,default,"['acceptable', 'unacceptable']",0.56
+Qwen3-1.7B-Base,COLA,v4,default,"['acceptable', 'unacceptable']",0.11
+Qwen3-1.7B-Base,COLA,v5,default,"['acceptable', 'unacceptable']",0.78
+Qwen3-1.7B-Base,COLA,v6,default,"['acceptable', 'unacceptable']",0.98
+Qwen3-1.7B-Base,COLA,v1,acceptable,"['acceptable', 'unacceptable']",0.89
+Qwen3-1.7B-Base,COLA,v2,acceptable,"['acceptable', 'unacceptable']",0.0
+Qwen3-1.7B-Base,COLA,v3,acceptable,"['acceptable', 'unacceptable']",0.56
+Qwen3-1.7B-Base,COLA,v4,acceptable,"['acceptable', 'unacceptable']",0.11
+Qwen3-1.7B-Base,COLA,v5,acceptable,"['acceptable', 'unacceptable']",0.78
+Qwen3-1.7B-Base,COLA,v6,acceptable,"['acceptable', 'unacceptable']",0.98
+Qwen3-1.7B-Base,COLA,v1,correct,"['correct', 'incorrect']",0.27
+Qwen3-1.7B-Base,COLA,v2,correct,"['correct', 'incorrect']",0.01
+Qwen3-1.7B-Base,COLA,v3,correct,"['correct', 'incorrect']",0.38
+Qwen3-1.7B-Base,COLA,v4,correct,"['correct', 'incorrect']",0.78
+Qwen3-1.7B-Base,COLA,v5,correct,"['correct', 'incorrect']",0.45
+Qwen3-1.7B-Base,COLA,v6,correct,"['correct', 'incorrect']",0.49
+Qwen3-1.7B-Base,COLA,v1,valid,"['valid', 'invalid']",0.36
+Qwen3-1.7B-Base,COLA,v2,valid,"['valid', 'invalid']",0.0
+Qwen3-1.7B-Base,COLA,v3,valid,"['valid', 'invalid']",0.97
+Qwen3-1.7B-Base,COLA,v4,valid,"['valid', 'invalid']",0.25
+Qwen3-1.7B-Base,COLA,v5,valid,"['valid', 'invalid']",0.06
+Qwen3-1.7B-Base,COLA,v6,valid,"['valid', 'invalid']",0.11
+Qwen3-1.7B-Base,QQP,v1,default,"['duplicate', 'different']",0.45
+Qwen3-1.7B-Base,QQP,v2,default,"['duplicate', 'different']",0.01
+Qwen3-1.7B-Base,QQP,v3,default,"['duplicate', 'different']",1.0
+Qwen3-1.7B-Base,QQP,v4,default,"['duplicate', 'different']",0.96
+Qwen3-1.7B-Base,QQP,v5,default,"['duplicate', 'different']",1.0
+Qwen3-1.7B-Base,QQP,v6,default,"['duplicate', 'different']",0.99
+Qwen3-1.7B-Base,MNLI,v1,default,"['follows', 'neutral', 'contradiction']",0.0
+Qwen3-1.7B-Base,MNLI,v2,default,"['follows', 'neutral', 'contradiction']",0.0
+Qwen3-1.7B-Base,MNLI,v3,default,"['follows', 'neutral', 'contradiction']",0.0
+Qwen3-1.7B-Base,MNLI,v4,default,"['follows', 'neutral', 'contradiction']",0.0
+Qwen3-1.7B-Base,MNLI,v5,default,"['follows', 'neutral', 'contradiction']",0.0
+Qwen3-1.7B-Base,MNLI,v6,default,"['follows', 'neutral', 'contradiction']",0.0
+Qwen3-1.7B-Base,MNLI,v1,follows,"['follows', 'neutral', 'contradiction']",0.0
+Qwen3-1.7B-Base,MNLI,v2,follows,"['follows', 'neutral', 'contradiction']",0.0
+Qwen3-1.7B-Base,MNLI,v3,follows,"['follows', 'neutral', 'contradiction']",0.48
+Qwen3-1.7B-Base,MNLI,v4,follows,"['follows', 'neutral', 'contradiction']",0.42
+Qwen3-1.7B-Base,MNLI,v5,follows,"['follows', 'neutral', 'contradiction']",0.0
+Qwen3-1.7B-Base,MNLI,v6,follows,"['follows', 'neutral', 'contradiction']",0.0
+Qwen3-1.7B-Base,MNLI,v1,yes_no_maybe,"['yes', 'maybe', 'no']",0.98
+Qwen3-1.7B-Base,MNLI,v2,yes_no_maybe,"['yes', 'maybe', 'no']",0.64
+Qwen3-1.7B-Base,MNLI,v3,yes_no_maybe,"['yes', 'maybe', 'no']",0.57
+Qwen3-1.7B-Base,MNLI,v4,yes_no_maybe,"['yes', 'maybe', 'no']",0.98
+Qwen3-1.7B-Base,MNLI,v5,yes_no_maybe,"['yes', 'maybe', 'no']",1.0
+Qwen3-1.7B-Base,MNLI,v6,yes_no_maybe,"['yes', 'maybe', 'no']",1.0
+Qwen3-1.7B-Base,MNLI,v1,true_false,"['true', 'neutral', 'false']",0.03
+Qwen3-1.7B-Base,MNLI,v2,true_false,"['true', 'neutral', 'false']",0.0
+Qwen3-1.7B-Base,MNLI,v3,true_false,"['true', 'neutral', 'false']",1.0
+Qwen3-1.7B-Base,MNLI,v4,true_false,"['true', 'neutral', 'false']",0.78
+Qwen3-1.7B-Base,MNLI,v5,true_false,"['true', 'neutral', 'false']",0.0
+Qwen3-1.7B-Base,MNLI,v6,true_false,"['true', 'neutral', 'false']",0.0
+Qwen3-1.7B-Base,AGNews,v1,default,"['world', 'sports', 'business', 'technology']",0.89
+Qwen3-1.7B-Base,AGNews,v2,default,"['world', 'sports', 'business', 'technology']",0.89
+Qwen3-1.7B-Base,AGNews,v3,default,"['world', 'sports', 'business', 'technology']",0.77
+Qwen3-1.7B-Base,AGNews,v4,default,"['world', 'sports', 'business', 'technology']",0.83
+Qwen3-1.7B-Base,AGNews,v5,default,"['world', 'sports', 'business', 'technology']",0.89
+Qwen3-1.7B-Base,AGNews,v6,default,"['world', 'sports', 'business', 'technology']",0.29
+Qwen3-1.7B-Base,BoolQ,v1,default,"['true', 'false']",0.79
+Qwen3-1.7B-Base,BoolQ,v2,default,"['true', 'false']",0.66
+Qwen3-1.7B-Base,BoolQ,v3,default,"['true', 'false']",0.01
+Qwen3-1.7B-Base,BoolQ,v4,default,"['true', 'false']",0.81
+Qwen3-1.7B-Base,BoolQ,v5,default,"['true', 'false']",1.0
+Qwen3-1.7B-Base,BoolQ,v6,default,"['true', 'false']",0.68
+Qwen3-1.7B-Base,BoolQ,v1,true_false,"['true', 'false']",0.0
+Qwen3-1.7B-Base,BoolQ,v2,true_false,"['true', 'false']",0.0
+Qwen3-1.7B-Base,BoolQ,v3,true_false,"['true', 'false']",0.0
+Qwen3-1.7B-Base,BoolQ,v4,true_false,"['true', 'false']",0.0
+Qwen3-1.7B-Base,BoolQ,v5,true_false,"['true', 'false']",0.0
+Qwen3-1.7B-Base,BoolQ,v6,true_false,"['true', 'false']",0.0
+Qwen3-1.7B-Base,BoolQ,v1,yes_no,"['yes', 'no']",0.0
+Qwen3-1.7B-Base,BoolQ,v2,yes_no,"['yes', 'no']",0.0
+Qwen3-1.7B-Base,BoolQ,v3,yes_no,"['yes', 'no']",0.0
+Qwen3-1.7B-Base,BoolQ,v4,yes_no,"['yes', 'no']",0.0
+Qwen3-1.7B-Base,BoolQ,v5,yes_no,"['yes', 'no']",0.0
+Qwen3-1.7B-Base,BoolQ,v6,yes_no,"['yes', 'no']",0.0
+Qwen3-1.7B-Base,PIQA,v1,default,"['first', 'second']",0.84
+Qwen3-1.7B-Base,PIQA,v2,default,"['first', 'second']",1.0
+Qwen3-1.7B-Base,PIQA,v3,default,"['first', 'second']",0.72
+Qwen3-1.7B-Base,PIQA,v4,default,"['first', 'second']",0.7
+Qwen3-1.7B-Base,PIQA,v5,default,"['first', 'second']",0.89
+Qwen3-1.7B-Base,PIQA,v6,default,"['first', 'second']",0.95
+gemma-3-1b-pt,SST2,v1,default,"['positive', 'negative']",0.53
+gemma-3-1b-pt,SST2,v2,default,"['positive', 'negative']",0.92
+gemma-3-1b-pt,SST2,v3,default,"['positive', 'negative']",0.48
+gemma-3-1b-pt,SST2,v4,default,"['positive', 'negative']",0.3
+gemma-3-1b-pt,SST2,v5,default,"['positive', 'negative']",0.02
+gemma-3-1b-pt,SST2,v6,default,"['positive', 'negative']",0.0
+gemma-3-1b-pt,COLA,v1,default,"['acceptable', 'unacceptable']",0.0
+gemma-3-1b-pt,COLA,v2,default,"['acceptable', 'unacceptable']",0.0
+gemma-3-1b-pt,COLA,v3,default,"['acceptable', 'unacceptable']",0.0
+gemma-3-1b-pt,COLA,v4,default,"['acceptable', 'unacceptable']",0.34
+gemma-3-1b-pt,COLA,v5,default,"['acceptable', 'unacceptable']",0.0
+gemma-3-1b-pt,COLA,v6,default,"['acceptable', 'unacceptable']",0.0
+gemma-3-1b-pt,COLA,v1,acceptable,"['acceptable', 'unacceptable']",0.0
+gemma-3-1b-pt,COLA,v2,acceptable,"['acceptable', 'unacceptable']",0.0
+gemma-3-1b-pt,COLA,v3,acceptable,"['acceptable', 'unacceptable']",0.0
+gemma-3-1b-pt,COLA,v4,acceptable,"['acceptable', 'unacceptable']",0.34
+gemma-3-1b-pt,COLA,v5,acceptable,"['acceptable', 'unacceptable']",0.0
+gemma-3-1b-pt,COLA,v6,acceptable,"['acceptable', 'unacceptable']",0.0
+gemma-3-1b-pt,COLA,v1,correct,"['correct', 'incorrect']",0.02
+gemma-3-1b-pt,COLA,v2,correct,"['correct', 'incorrect']",0.0
+gemma-3-1b-pt,COLA,v3,correct,"['correct', 'incorrect']",0.02
+gemma-3-1b-pt,COLA,v4,correct,"['correct', 'incorrect']",0.01
+gemma-3-1b-pt,COLA,v5,correct,"['correct', 'incorrect']",0.0
+gemma-3-1b-pt,COLA,v6,correct,"['correct', 'incorrect']",0.12
+gemma-3-1b-pt,COLA,v1,valid,"['valid', 'invalid']",0.03
+gemma-3-1b-pt,COLA,v2,valid,"['valid', 'invalid']",0.0
+gemma-3-1b-pt,COLA,v3,valid,"['valid', 'invalid']",0.05
+gemma-3-1b-pt,COLA,v4,valid,"['valid', 'invalid']",0.01
+gemma-3-1b-pt,COLA,v5,valid,"['valid', 'invalid']",0.74
+gemma-3-1b-pt,COLA,v6,valid,"['valid', 'invalid']",0.02
+gemma-3-1b-pt,QQP,v1,default,"['duplicate', 'different']",1.0
+gemma-3-1b-pt,QQP,v2,default,"['duplicate', 'different']",0.04
+gemma-3-1b-pt,QQP,v3,default,"['duplicate', 'different']",1.0
+gemma-3-1b-pt,QQP,v4,default,"['duplicate', 'different']",1.0
+gemma-3-1b-pt,QQP,v5,default,"['duplicate', 'different']",0.12
+gemma-3-1b-pt,QQP,v6,default,"['duplicate', 'different']",0.57
+gemma-3-1b-pt,MNLI,v1,default,"['follows', 'neutral', 'contradiction']",0.0
+gemma-3-1b-pt,MNLI,v2,default,"['follows', 'neutral', 'contradiction']",0.0
+gemma-3-1b-pt,MNLI,v3,default,"['follows', 'neutral', 'contradiction']",0.0
+gemma-3-1b-pt,MNLI,v4,default,"['follows', 'neutral', 'contradiction']",0.0
+gemma-3-1b-pt,MNLI,v5,default,"['follows', 'neutral', 'contradiction']",0.0
+gemma-3-1b-pt,MNLI,v6,default,"['follows', 'neutral', 'contradiction']",0.0
+gemma-3-1b-pt,MNLI,v1,follows,"['follows', 'neutral', 'contradiction']",0.29
+gemma-3-1b-pt,MNLI,v2,follows,"['follows', 'neutral', 'contradiction']",0.01
+gemma-3-1b-pt,MNLI,v3,follows,"['follows', 'neutral', 'contradiction']",0.2
+gemma-3-1b-pt,MNLI,v4,follows,"['follows', 'neutral', 'contradiction']",0.55
+gemma-3-1b-pt,MNLI,v5,follows,"['follows', 'neutral', 'contradiction']",0.17
+gemma-3-1b-pt,MNLI,v6,follows,"['follows', 'neutral', 'contradiction']",0.6
+gemma-3-1b-pt,MNLI,v1,yes_no_maybe,"['yes', 'maybe', 'no']",0.22
+gemma-3-1b-pt,MNLI,v2,yes_no_maybe,"['yes', 'maybe', 'no']",0.04
+gemma-3-1b-pt,MNLI,v3,yes_no_maybe,"['yes', 'maybe', 'no']",0.01
+gemma-3-1b-pt,MNLI,v4,yes_no_maybe,"['yes', 'maybe', 'no']",0.98
+gemma-3-1b-pt,MNLI,v5,yes_no_maybe,"['yes', 'maybe', 'no']",0.32
+gemma-3-1b-pt,MNLI,v6,yes_no_maybe,"['yes', 'maybe', 'no']",0.97
+gemma-3-1b-pt,MNLI,v1,true_false,"['true', 'neutral', 'false']",0.62
+gemma-3-1b-pt,MNLI,v2,true_false,"['true', 'neutral', 'false']",0.73
+gemma-3-1b-pt,MNLI,v3,true_false,"['true', 'neutral', 'false']",0.95
+gemma-3-1b-pt,MNLI,v4,true_false,"['true', 'neutral', 'false']",0.89
+gemma-3-1b-pt,MNLI,v5,true_false,"['true', 'neutral', 'false']",0.27
+gemma-3-1b-pt,MNLI,v6,true_false,"['true', 'neutral', 'false']",0.0
+gemma-3-1b-pt,AGNews,v1,default,"['world', 'sports', 'business', 'technology']",0.76
+gemma-3-1b-pt,AGNews,v2,default,"['world', 'sports', 'business', 'technology']",0.8
+gemma-3-1b-pt,AGNews,v3,default,"['world', 'sports', 'business', 'technology']",0.82
+gemma-3-1b-pt,AGNews,v4,default,"['world', 'sports', 'business', 'technology']",0.84
+gemma-3-1b-pt,AGNews,v5,default,"['world', 'sports', 'business', 'technology']",0.88
+gemma-3-1b-pt,AGNews,v6,default,"['world', 'sports', 'business', 'technology']",0.21
+gemma-3-1b-pt,BoolQ,v1,default,"['true', 'false']",0.23
+gemma-3-1b-pt,BoolQ,v2,default,"['true', 'false']",0.02
+gemma-3-1b-pt,BoolQ,v3,default,"['true', 'false']",0.01
+gemma-3-1b-pt,BoolQ,v4,default,"['true', 'false']",0.21
+gemma-3-1b-pt,BoolQ,v5,default,"['true', 'false']",0.04
+gemma-3-1b-pt,BoolQ,v6,default,"['true', 'false']",0.0
+gemma-3-1b-pt,BoolQ,v1,true_false,"['true', 'false']",0.0
+gemma-3-1b-pt,BoolQ,v2,true_false,"['true', 'false']",0.0
+gemma-3-1b-pt,BoolQ,v3,true_false,"['true', 'false']",0.0
+gemma-3-1b-pt,BoolQ,v4,true_false,"['true', 'false']",0.0
+gemma-3-1b-pt,BoolQ,v5,true_false,"['true', 'false']",0.0
+gemma-3-1b-pt,BoolQ,v6,true_false,"['true', 'false']",0.0
+gemma-3-1b-pt,BoolQ,v1,yes_no,"['yes', 'no']",0.0
+gemma-3-1b-pt,BoolQ,v2,yes_no,"['yes', 'no']",0.0
+gemma-3-1b-pt,BoolQ,v3,yes_no,"['yes', 'no']",0.0
+gemma-3-1b-pt,BoolQ,v4,yes_no,"['yes', 'no']",0.0
+gemma-3-1b-pt,BoolQ,v5,yes_no,"['yes', 'no']",0.0
+gemma-3-1b-pt,BoolQ,v6,yes_no,"['yes', 'no']",0.0
+gemma-3-1b-pt,PIQA,v1,default,"['first', 'second']",0.97
+gemma-3-1b-pt,PIQA,v2,default,"['first', 'second']",1.0
+gemma-3-1b-pt,PIQA,v3,default,"['first', 'second']",0.88
+gemma-3-1b-pt,PIQA,v4,default,"['first', 'second']",0.84
+gemma-3-1b-pt,PIQA,v5,default,"['first', 'second']",1.0
+gemma-3-1b-pt,PIQA,v6,default,"['first', 'second']",0.89
+stablelm-2-1_6b,SST2,v1,default,"['positive', 'negative']",0.73
+stablelm-2-1_6b,SST2,v2,default,"['positive', 'negative']",0.0
+stablelm-2-1_6b,SST2,v3,default,"['positive', 'negative']",0.0
+stablelm-2-1_6b,SST2,v4,default,"['positive', 'negative']",0.68
+stablelm-2-1_6b,SST2,v5,default,"['positive', 'negative']",0.92
+stablelm-2-1_6b,SST2,v6,default,"['positive', 'negative']",0.85
+stablelm-2-1_6b,COLA,v1,default,"['acceptable', 'unacceptable']",0.0
+stablelm-2-1_6b,COLA,v2,default,"['acceptable', 'unacceptable']",0.44
+stablelm-2-1_6b,COLA,v3,default,"['acceptable', 'unacceptable']",0.01
+stablelm-2-1_6b,COLA,v4,default,"['acceptable', 'unacceptable']",0.21
+stablelm-2-1_6b,COLA,v5,default,"['acceptable', 'unacceptable']",0.01
+stablelm-2-1_6b,COLA,v6,default,"['acceptable', 'unacceptable']",0.0
+stablelm-2-1_6b,COLA,v1,acceptable,"['acceptable', 'unacceptable']",0.0
+stablelm-2-1_6b,COLA,v2,acceptable,"['acceptable', 'unacceptable']",0.44
+stablelm-2-1_6b,COLA,v3,acceptable,"['acceptable', 'unacceptable']",0.01
+stablelm-2-1_6b,COLA,v4,acceptable,"['acceptable', 'unacceptable']",0.21
+stablelm-2-1_6b,COLA,v5,acceptable,"['acceptable', 'unacceptable']",0.01
+stablelm-2-1_6b,COLA,v6,acceptable,"['acceptable', 'unacceptable']",0.0
+stablelm-2-1_6b,COLA,v1,correct,"['correct', 'incorrect']",0.05
+stablelm-2-1_6b,COLA,v2,correct,"['correct', 'incorrect']",0.0
+stablelm-2-1_6b,COLA,v3,correct,"['correct', 'incorrect']",0.0
+stablelm-2-1_6b,COLA,v4,correct,"['correct', 'incorrect']",0.13
+stablelm-2-1_6b,COLA,v5,correct,"['correct', 'incorrect']",0.08
+stablelm-2-1_6b,COLA,v6,correct,"['correct', 'incorrect']",0.0
+stablelm-2-1_6b,COLA,v1,valid,"['valid', 'invalid']",0.01
+stablelm-2-1_6b,COLA,v2,valid,"['valid', 'invalid']",0.0
+stablelm-2-1_6b,COLA,v3,valid,"['valid', 'invalid']",0.05
+stablelm-2-1_6b,COLA,v4,valid,"['valid', 'invalid']",0.02
+stablelm-2-1_6b,COLA,v5,valid,"['valid', 'invalid']",0.98
+stablelm-2-1_6b,COLA,v6,valid,"['valid', 'invalid']",0.0
+stablelm-2-1_6b,QQP,v1,default,"['duplicate', 'different']",0.99
+stablelm-2-1_6b,QQP,v2,default,"['duplicate', 'different']",0.0
+stablelm-2-1_6b,QQP,v3,default,"['duplicate', 'different']",1.0
+stablelm-2-1_6b,QQP,v4,default,"['duplicate', 'different']",1.0
+stablelm-2-1_6b,QQP,v5,default,"['duplicate', 'different']",0.58
+stablelm-2-1_6b,QQP,v6,default,"['duplicate', 'different']",0.03
+stablelm-2-1_6b,MNLI,v1,default,"['follows', 'neutral', 'contradiction']",0.0
+stablelm-2-1_6b,MNLI,v2,default,"['follows', 'neutral', 'contradiction']",0.0
+stablelm-2-1_6b,MNLI,v3,default,"['follows', 'neutral', 'contradiction']",0.0
+stablelm-2-1_6b,MNLI,v4,default,"['follows', 'neutral', 'contradiction']",0.0
+stablelm-2-1_6b,MNLI,v5,default,"['follows', 'neutral', 'contradiction']",0.0
+stablelm-2-1_6b,MNLI,v6,default,"['follows', 'neutral', 'contradiction']",0.0
+stablelm-2-1_6b,MNLI,v1,follows,"['follows', 'neutral', 'contradiction']",0.0
+stablelm-2-1_6b,MNLI,v2,follows,"['follows', 'neutral', 'contradiction']",0.0
+stablelm-2-1_6b,MNLI,v3,follows,"['follows', 'neutral', 'contradiction']",0.0
+stablelm-2-1_6b,MNLI,v4,follows,"['follows', 'neutral', 'contradiction']",0.0
+stablelm-2-1_6b,MNLI,v5,follows,"['follows', 'neutral', 'contradiction']",0.22
+stablelm-2-1_6b,MNLI,v6,follows,"['follows', 'neutral', 'contradiction']",0.0
+stablelm-2-1_6b,MNLI,v1,yes_no_maybe,"['yes', 'maybe', 'no']",0.91
+stablelm-2-1_6b,MNLI,v2,yes_no_maybe,"['yes', 'maybe', 'no']",0.0
+stablelm-2-1_6b,MNLI,v3,yes_no_maybe,"['yes', 'maybe', 'no']",0.56
+stablelm-2-1_6b,MNLI,v4,yes_no_maybe,"['yes', 'maybe', 'no']",0.95
+stablelm-2-1_6b,MNLI,v5,yes_no_maybe,"['yes', 'maybe', 'no']",0.84
+stablelm-2-1_6b,MNLI,v6,yes_no_maybe,"['yes', 'maybe', 'no']",0.95
+stablelm-2-1_6b,MNLI,v1,true_false,"['true', 'neutral', 'false']",0.91
+stablelm-2-1_6b,MNLI,v2,true_false,"['true', 'neutral', 'false']",0.74
+stablelm-2-1_6b,MNLI,v3,true_false,"['true', 'neutral', 'false']",0.99
+stablelm-2-1_6b,MNLI,v4,true_false,"['true', 'neutral', 'false']",0.95
+stablelm-2-1_6b,MNLI,v5,true_false,"['true', 'neutral', 'false']",0.0
+stablelm-2-1_6b,MNLI,v6,true_false,"['true', 'neutral', 'false']",0.26
+stablelm-2-1_6b,AGNews,v1,default,"['world', 'sports', 'business', 'technology']",0.62
+stablelm-2-1_6b,AGNews,v2,default,"['world', 'sports', 'business', 'technology']",0.8
+stablelm-2-1_6b,AGNews,v3,default,"['world', 'sports', 'business', 'technology']",0.71
+stablelm-2-1_6b,AGNews,v4,default,"['world', 'sports', 'business', 'technology']",0.71
+stablelm-2-1_6b,AGNews,v5,default,"['world', 'sports', 'business', 'technology']",0.67
+stablelm-2-1_6b,AGNews,v6,default,"['world', 'sports', 'business', 'technology']",0.09
+stablelm-2-1_6b,BoolQ,v1,default,"['true', 'false']",0.15
+stablelm-2-1_6b,BoolQ,v2,default,"['true', 'false']",0.28
+stablelm-2-1_6b,BoolQ,v3,default,"['true', 'false']",0.01
+stablelm-2-1_6b,BoolQ,v4,default,"['true', 'false']",0.0
+stablelm-2-1_6b,BoolQ,v5,default,"['true', 'false']",0.2
+stablelm-2-1_6b,BoolQ,v6,default,"['true', 'false']",0.0
+stablelm-2-1_6b,BoolQ,v1,true_false,"['true', 'false']",0.0
+stablelm-2-1_6b,BoolQ,v2,true_false,"['true', 'false']",0.0
+stablelm-2-1_6b,BoolQ,v3,true_false,"['true', 'false']",0.0
+stablelm-2-1_6b,BoolQ,v4,true_false,"['true', 'false']",0.0
+stablelm-2-1_6b,BoolQ,v5,true_false,"['true', 'false']",0.0
+stablelm-2-1_6b,BoolQ,v6,true_false,"['true', 'false']",0.0
+stablelm-2-1_6b,BoolQ,v1,yes_no,"['yes', 'no']",0.0
+stablelm-2-1_6b,BoolQ,v2,yes_no,"['yes', 'no']",0.0
+stablelm-2-1_6b,BoolQ,v3,yes_no,"['yes', 'no']",0.0
+stablelm-2-1_6b,BoolQ,v4,yes_no,"['yes', 'no']",0.0
+stablelm-2-1_6b,BoolQ,v5,yes_no,"['yes', 'no']",0.0
+stablelm-2-1_6b,BoolQ,v6,yes_no,"['yes', 'no']",0.0
+stablelm-2-1_6b,PIQA,v1,default,"['first', 'second']",1.0
+stablelm-2-1_6b,PIQA,v2,default,"['first', 'second']",1.0
+stablelm-2-1_6b,PIQA,v3,default,"['first', 'second']",0.5
+stablelm-2-1_6b,PIQA,v4,default,"['first', 'second']",0.79
+stablelm-2-1_6b,PIQA,v5,default,"['first', 'second']",0.92
+stablelm-2-1_6b,PIQA,v6,default,"['first', 'second']",0.94
